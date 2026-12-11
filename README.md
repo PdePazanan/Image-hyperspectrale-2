@@ -4,9 +4,9 @@
 
 **Group:** 4
 
-**Members:** [Thi Trang Ngan Dao, Paul Serre de Pazanan]
+**Members:** Thi Trang Ngan Dao, Paul Serre de Pazanan
 
-**Instructor:** [name]
+**Instructor:** Nicolas Ducros
 
 **Rules and grading:** see the [`info`](https://github.com/tdsi-project/info) repository
 
